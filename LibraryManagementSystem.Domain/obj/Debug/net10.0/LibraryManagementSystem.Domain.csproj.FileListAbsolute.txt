@@ -1,0 +1,11 @@
+C:\Desktop\LibraryManagementSystem.App\LibraryManagementSystem.Domain\bin\Debug\net10.0\LibraryManagementSystem.Domain.deps.json
+C:\Desktop\LibraryManagementSystem.App\LibraryManagementSystem.Domain\bin\Debug\net10.0\LibraryManagementSystem.Domain.dll
+C:\Desktop\LibraryManagementSystem.App\LibraryManagementSystem.Domain\bin\Debug\net10.0\LibraryManagementSystem.Domain.pdb
+C:\Desktop\LibraryManagementSystem.App\LibraryManagementSystem.Domain\obj\Debug\net10.0\LibraryManagementSystem.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Desktop\LibraryManagementSystem.App\LibraryManagementSystem.Domain\obj\Debug\net10.0\LibraryManagementSystem.Domain.AssemblyInfoInputs.cache
+C:\Desktop\LibraryManagementSystem.App\LibraryManagementSystem.Domain\obj\Debug\net10.0\LibraryManagementSystem.Domain.AssemblyInfo.cs
+C:\Desktop\LibraryManagementSystem.App\LibraryManagementSystem.Domain\obj\Debug\net10.0\LibraryManagementSystem.Domain.csproj.CoreCompileInputs.cache
+C:\Desktop\LibraryManagementSystem.App\LibraryManagementSystem.Domain\obj\Debug\net10.0\LibraryManagementSystem.Domain.dll
+C:\Desktop\LibraryManagementSystem.App\LibraryManagementSystem.Domain\obj\Debug\net10.0\refint\LibraryManagementSystem.Domain.dll
+C:\Desktop\LibraryManagementSystem.App\LibraryManagementSystem.Domain\obj\Debug\net10.0\LibraryManagementSystem.Domain.pdb
+C:\Desktop\LibraryManagementSystem.App\LibraryManagementSystem.Domain\obj\Debug\net10.0\ref\LibraryManagementSystem.Domain.dll
